@@ -3,6 +3,7 @@ title = '臺灣人學注音'
 date = 2026-10-04T14:28:34+08:00
 categories = ['心得']
 tags = ['語言']
+series = ['BlogBlog 同樂會投稿']
 +++
 
 > 這是我的「[BlogBlog 同樂會 - 2026 年 10 月](https://blogblog.club/party)」的投稿文章。本月主題是「[語言的習得、傳承與推廣](https://angeci.github.io/blog/zh/blogblog-party-languages/)」，由 [AngeCI](https://angeci.github.io/blog/zh/) 主持。如果你有自己的部落格，歡迎一起來參加！
