@@ -1,6 +1,7 @@
 +++
 title = '臺灣人學注音'
 date = 2026-10-04T14:28:34+08:00
+lastmod = 2026-10-04T14:28:34+08:00
 categories = ['心得']
 tags = ['語言']
 series = ['BlogBlog 同樂會投稿']
