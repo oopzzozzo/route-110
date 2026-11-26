@@ -22,3 +22,35 @@ html.dark {
   --d-red-fill: rgb(81, 45, 43);
   --d-yellow-fill: rgb(40, 29, 0);
 }
+
+/* Photo tables (opt in with {.photo-table} under the table): header row is the caption, body row the photos.
+   Each column is 40% of the content width; photos stay within half the screen height. */
+.article-content table.photo-table {
+  table-layout: fixed;
+  width: 40%;
+  margin-left: auto;
+  margin-right: auto;
+}
+.article-content table.photo-table:has(th:nth-child(2)) {
+  width: 80%;
+}
+.article-content table.photo-table:has(th:nth-child(2)) :is(th, td) {
+  width: 50%;
+}
+.article-content table.photo-table:has(th:nth-child(3)) :is(th, td) {
+  width: 33.333%;
+}
+.article-content table.photo-table :is(th, td) {
+  text-align: center;
+  vertical-align: top;
+  padding-left: 0.25rem;
+  padding-right: 0.25rem;
+}
+.article-content table.photo-table img {
+  display: block;
+  max-width: 100%;
+  max-height: 50vh;
+  width: auto;
+  height: auto;
+  margin: 0 auto;
+}

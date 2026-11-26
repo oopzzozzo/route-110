@@ -4,6 +4,8 @@
 [goldmark]
 [goldmark.renderer]
   unsafe = true
+[goldmark.parser.attribute]
+  block = true  # allows {.class} after a block, e.g. {.photo-table}
 
 [highlight]
   noClasses = false
