@@ -5,7 +5,9 @@ categories = ['心得']
 series = ['架設部落格', 'BlogBlog 同樂會投稿']
 +++
 
-本來我架設部落格是為了累積一些技術文章材料，[好在找工作時方便行銷自己]({{<ref "start-blog">}}。
+> 這是我的「[BlogBlog 同樂會 - 2026 年 11 月](https://blogblog.club/party)」的投稿文章。本月主題是「[部落格文章（與他們的產地）](https://blog.giveanornot.com/blogblogparty-blog-posts/)」，由 [資工小廢物 - JN](https://blog.giveanornot.com/) 主持。如果你有自己的部落格，歡迎一起來參加！
+
+本來我架設部落格是為了累積一些技術文章材料，[好在找工作時方便行銷自己]({{<ref "start-blog">}})。
 
 但是，我既[不會寫技術文章]({{<ref "ptt2/it-ironman-cont">}})，也[很少認真讀書]({{<ref "ptt2/feynman-gates-conversation">}})。之前想把寫得很亂的 it 鐵人文章整理到部落格，也拖了兩年。
 
