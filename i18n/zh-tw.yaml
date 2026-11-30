@@ -2,5 +2,6 @@ global:
   language: "中文"
 
 article:
+  part_of_named_series: "本文屬於選集「{{ .Name }}」"
   post_count:
     other: "{{ .Count }} 篇"

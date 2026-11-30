@@ -1,3 +1,4 @@
 article:
+  part_of_named_series: 'Part of the series "{{ .Name }}"'
   post_count:
     other: "{{ .Count }} posts"
