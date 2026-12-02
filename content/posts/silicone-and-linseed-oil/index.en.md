@@ -1,13 +1,14 @@
 +++
 title = 'Silicone and Linseed Oil'
 date = 2025-12-09T06:50:04+08:00
+lastmod = 2025-12-09T08:07:09+08:00
 categories = ['Life']
 tags = ['Machine Translation']
 +++
 
 For the past two weeks, my family members have been busy with their own affairs, and I finally have more time to organize my living space. Doing things LLMs can't help me with.
 
-# Silicone
+### Silicone
 I've only bought silicone three times in my life.
 - When I participated in the Si-Yuan Science and Creativity Competition in high school, I found that anything that leaked when glued with hot melt adhesive could be solved with silicone.
 - When I first moved to Singapore, I put a blackboard on the wall in my room, attached a plastic cable tray to serve as a chalk rail, and applied silicone to protect the gaps from chalk dust.
@@ -17,7 +18,7 @@ I used it more frequently in high school, and each time, I'd feel unwell afterwa
 
 Despite the discomfort, its effectiveness is undeniable. There's no reason to give it up.
 
-# Linseed Oil
+### Linseed Oil
 As far as I know, I've used it twice:
 - In high school art class, mixed with turpentine for oil painting.
 - This week, to wipe down the dining table and chair set I bought from IKEA.

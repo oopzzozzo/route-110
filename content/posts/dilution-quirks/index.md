@@ -1,10 +1,11 @@
 +++
 title = '只有我這樣洗米嗎？'
 date = 2026-02-28T22:03:43+08:00
+lastmod = 2026-02-28T23:49:41+08:00
 categories = ['心得']
 series = ['BlogBlog 同樂會投稿']
 +++
-> 這是我的「[BlogBlog 同樂會 - 2026 年 2 月](https://blogblog.club/party)」的投稿文章。本月主題是「[只有我這樣嗎？](https://wiwi.blog/blog/blogblog-party-feb-2026)」，由 [Wiwi](https://wiwi.blog/) 主持。如果你有自己的部落格，歡迎一起來參加！
+> 這是我的「[BlogBlog 同樂會 - 2026 年 2 月](https://blogblog.club/party/)」的投稿文章。本月主題是「[只有我這樣嗎？](https://wiwi.blog/blog/blogblog-party-feb-2026)」，由 [Wiwi](https://wiwi.blog/) 主持。如果你有自己的部落格，歡迎一起來參加！
 
 ### 濾網洗米
 大概國一的時候。我放學回家會洗米放進電鍋煮。等媽媽回家煮菜就可以吃飯了。

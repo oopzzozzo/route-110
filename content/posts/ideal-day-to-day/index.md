@@ -1,11 +1,12 @@
 +++
 title = '理想の日常'
 date = 2026-03-31T22:09:27+08:00
+lastmod = 2026-04-01T00:02:20+08:00
 categories = ['心得']
 series = ['BlogBlog 同樂會投稿']
 +++
 
-> 這是我的「[BlogBlog 同樂會 - 2026 年 3 月](https://blogblog.club/party)」的投稿文章。本月主題是「[理想的日常](https://alexhsu.com/perfect-days)」，由 [Alex Hsu](https://alexhsu.com/) 主持。如果你有自己的部落格，歡迎一起來參加！
+> 這是我的「[BlogBlog 同樂會 - 2026 年 3 月](https://blogblog.club/party/)」的投稿文章。本月主題是「[理想的日常](https://alexhsu.com/perfect-days)」，由 [Alex Hsu](https://alexhsu.com/) 主持。如果你有自己的部落格，歡迎一起來參加！
 
 ### 理想の日常
 > 最近我常常在想自己理想的日常到底是什麼樣子的？是整天都在玩電動，還是享受家庭時光，還是都在埋頭創作，還是在異國坐在沙灘上看著潮起潮落？

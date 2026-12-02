@@ -13,7 +13,7 @@ tags = ['批兔']
 
 前陣子看到 Apple Watch 的新聞，才發現我弄反了，是充氧血比較會吸紅外線。<br>
 用血液對不同波長光的吸收率差異,,來推測血氧，即是血氧計。<br>
-參考資料︰https://bit.ly/2SgpVF7<br>
+參考資料︰https://archive.eettaiwan.com/www.eettaiwan.com/ART_8800711378_480502_TA_57e1bee9.HTM<br>
 <br>
 我當時只想到輔助抽血，沒想到血氧計。<br>
 可見我對於發大財的敏銳度還是太低。<br>
