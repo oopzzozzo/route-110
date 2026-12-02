@@ -2,3 +2,8 @@ article:
   part_of_named_series: 'Part of the series "{{ .Name }}"'
   post_count:
     other: "{{ .Count }} posts"
+
+meta:
+  list_description: '{{ .Title }} on {{ .Site }}, {{ .Count }} in total: {{ .Items }}'
+  taxonomy_description: 'All {{ .Title }} on {{ .Site }} ({{ .Count }}): {{ .Items }}'
+  separator: ", "

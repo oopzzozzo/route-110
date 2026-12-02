@@ -5,3 +5,8 @@ article:
   part_of_named_series: "本文屬於選集「{{ .Name }}」"
   post_count:
     other: "{{ .Count }} 篇"
+
+meta:
+  list_description: "{{ .Site }}「{{ .Title }}」的 {{ .Count }} 篇文章：{{ .Items }}"
+  taxonomy_description: "{{ .Site }}的全部{{ .Title }}，共 {{ .Count }} 個：{{ .Items }}"
+  separator: "、"
