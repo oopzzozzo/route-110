@@ -24,11 +24,17 @@
   {{ if $orig }}
     {{ $img := $orig }}
     {{ if gt $orig.Width 1200 }}{{ $img = $orig.Resize "1200x q82" }}{{ end }}
+    {{/* Detail view (what a click opens): at most 2000px on the long side, q80,
+         so pages never link to camera originals (up to ~7 MB). */}}
+    {{ $detail := $orig }}
+    {{ if and (in (slice "jpeg" "png" "webp") $orig.MediaType.SubType) (or (gt $orig.Width 2000) (gt $orig.Height 2000) (gt (len $orig.Content) 800000)) }}
+      {{ $detail = $orig.Fit "2000x2000 q80" }}
+    {{ end }}
     {{ $tag := printf `<img src="%s" alt="%s" width="%d" height="%d" loading="lazy"%s>`
         $img.RelPermalink .Text $img.Width $img.Height
         (cond (ne $style "") (printf ` style="%s"` $style) "") }}
     {{ if or (ne $img.RelPermalink $orig.RelPermalink) (ne $style "") }}
-      <a href="{{ $orig.RelPermalink }}">{{ $tag | safeHTML }}</a>
+      <a href="{{ $detail.RelPermalink }}">{{ $tag | safeHTML }}</a>
     {{ else }}
       {{ $tag | safeHTML }}
     {{ end }}
