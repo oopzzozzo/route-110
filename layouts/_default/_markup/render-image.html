@@ -15,7 +15,16 @@
 
 {{ if strings.HasSuffix (.Destination | lower) ".svg" }}
   {{ $r := .Page.Resources.GetMatch .Destination }}
-  {{ if $r }}{{ $r.Content | strings.ReplaceRE `color-scheme:\s*[^;"]+;?` "" | safeHTML }}{{ end }}
+  {{/* draw.io exports carry editor-only payload that browsers never show:
+       the whole diagram source in the root `content` attribute, and a PNG
+       copy of every text label as the <switch> fallback after <foreignObject>
+       (browsers always render the foreignObject branch). Drop both from the
+       inlined copy; the .svg files in the bundle stay editable in draw.io. */}}
+  {{ if $r }}{{ $r.Content
+      | strings.ReplaceRE `color-scheme:\s*[^;"]+;?` ""
+      | strings.ReplaceRE `\s+content="&lt;mxfile[^"]*"` ""
+      | strings.ReplaceRE `(</foreignObject>)<image [^>]*xlink:href="data:image/[^"]*"\s*/>` "$1"
+      | safeHTML }}{{ end }}
 {{ else }}
   {{ $orig := .Page.Resources.GetMatch .Destination }}
   {{ if and (not $orig) (strings.HasPrefix .Destination "/") }}
