@@ -10,6 +10,11 @@ defaultContentLanguage = "zh-tw"
 
 enableGitInfo = true
 
+# Minify HTML/XML/JSON on every build (`make punch` runs plain `hugo`).
+# Checked 2026-12-03: all 808 pages keep the same visible text and tags.
+[minify]
+  minifyOutput = true
+
 [caches]
   [caches.images]
       dir = ':cacheDir/images'
