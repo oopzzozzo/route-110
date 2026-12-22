@@ -1,0 +1,7 @@
+{{- /* {{< video "file.mp4" >}}: player for a video file next to index.md */ -}}
+{{- $src := .Get 0 -}}
+{{- with .Page.Resources.Get $src -}}
+<video controls playsinline preload="metadata" src="{{ .RelPermalink }}" style="width: 100%"></video>
+{{- else -}}
+{{- errorf "video shortcode: %q not found: %s" $src .Position -}}
+{{- end -}}

@@ -1,0 +1,7 @@
+{{- /* {{< audio "file.mp3" >}}: player for an audio file next to index.md */ -}}
+{{- $src := .Get 0 -}}
+{{- with .Page.Resources.Get $src -}}
+<audio controls preload="none" src="{{ .RelPermalink }}" style="width: 18rem; max-width: 100%"></audio>
+{{- else -}}
+{{- errorf "audio shortcode: %q not found: %s" $src .Position -}}
+{{- end -}}
